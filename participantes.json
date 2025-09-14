@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "nombre": "Laura Ortega",
+    "email": "laucor04@gmail.com",
+    "telefono": "3018904561"
+  },
+  {
+    "id": 2,
+    "nombre": "Fabio Ruiz",
+    "email": "fabcor@gmail.com",
+    "telefono": "3155678900"
+  },
+  {
+    "id": 3,
+    "nombre": "Juan Pablo Cortina",
+    "email": "juanpi@gmail.com",
+    "telefono": "3135609091"
+  }
+]
